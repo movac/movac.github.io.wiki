@@ -1,1 +1,3 @@
 Para poder obtener un buen formateo del contenido de un artículo, recomiendo visitar [esta guía](http://www.oneskyapp.com/es/docs/bootstrap/css/#type) que contiene los códigos necesarios para lograr una buena presentación.
+
+para ir practicando los códigos acá mencionados, recomiendo utilizar [este post](https://github.com/movac/movac.github.io/blob/master/_posts/2014-01-01-ejemplo.md) como prueba el cual puede ser modificado mediante [prose.io](http://prose.io)
