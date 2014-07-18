@@ -1,0 +1,1 @@
+Para poder obtener un buen formateo del contenido de un artículo, recomiendo visitar [esta guía](http://www.oneskyapp.com/es/docs/bootstrap/css/#type) que contiene los códigos necesarios para lograr una buena presentación.
