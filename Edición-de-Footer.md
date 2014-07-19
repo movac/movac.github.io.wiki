@@ -1,0 +1,4 @@
+El archivo que arma el menu del footer se encuentra dentro de la carpeta /_includes bajo el nombre banner_footer.html
+
+este se compone de 3 columnas, la primera columna se inicia en la [línea 3](https://github.com/movac/movac.github.io/blob/master/_includes/banner_footer.html#L3) y finaliza en la [línea 12](https://github.com/movac/movac.github.io/blob/master/_includes/banner_footer.html#L12). La segunda columna inicia en la [línea 13](https://github.com/movac/movac.github.io/blob/master/_includes/banner_footer.html#L13) y finaliza en la [linea 29](https://github.com/movac/movac.github.io/blob/master/_includes/banner_footer.html#L29). La tercera columna inicia en la [línea 30](https://github.com/movac/movac.github.io/blob/master/_includes/banner_footer.html#L30) y finaliza en la [línea 36](https://github.com/movac/movac.github.io/blob/master/_includes/banner_footer.html#L36)
+
