@@ -1,6 +1,6 @@
 Los artículos se crean dentro de la carpeta _post y estos tienen un nombre de archivo particular, el cual es:
 
-año-mes-dia-titulo.md
+año-mes-dia-titulo.md (en minúscula)
 
 ej:
 
