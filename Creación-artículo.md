@@ -12,7 +12,7 @@ El archivo en cuestion parte con 3 guiones (---) seguido de un contenido necesar
 
 #####Definición de llaves
 
-**permalink**: se refiere a la url que este tendrá a la hora de ser compartido con el público, siguiendo el ejemplo, esto quedaría http://constituyentechile.cl/noticias/todos-por-la-asamblea-constituyente-el-8-de-mayo.html
+**permalink**: se refiere a la url que este tendrá a la hora de ser compartido con el público, siguiendo el ejemplo, esto quedaría con el siguiente formato /noticias/todos-por-la-asamblea-constituyente-el-8-de-mayo.html
 
 **layout**: corresponde a la plantilla principal con la que se desplegará el artículo, por defecto se usa article_entry
 
